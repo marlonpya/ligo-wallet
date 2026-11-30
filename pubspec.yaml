@@ -27,7 +27,7 @@ dependencies:
     path: packages/feature_movements
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   go_router: ^18.1.4
   material_ui: ^1.9.0
   # wallet_api, wallet_data y wallet_storage solo se importan en
